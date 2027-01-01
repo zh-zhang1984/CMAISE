@@ -118,6 +118,9 @@ aside .filters{border-bottom:1px solid var(--rule)}
 .entry{padding:.68rem 0;border-bottom:1px solid var(--rule);line-height:1.6}
 .entry strong,.entry small{display:block;font-weight:400}
 .entry strong{font-size:.95rem}
+.entry small{display:flex;flex-wrap:wrap;align-items:center;gap:.28rem .45rem}
+.unit-tag{display:inline-block;padding:.06rem .45rem;border:1px solid var(--rule);border-radius:4px;background:color-mix(in srgb,var(--p0) 55%,transparent);color:var(--ink);font-size:.75rem;line-height:1.5}
+.pi-name{color:var(--muted)}
 .entry button{margin-right:.5rem;color:var(--muted)}
 .entry button:hover{color:var(--accent)}
 .metrics,.fields{display:grid;grid-template-columns:repeat(4,1fr)}
@@ -657,45 +660,51 @@ window.centers = [
   {"version":"v1.0","hospital":"海南医科大学第一附属医院","dept":"急诊科","pi":"Ping Rao","city":"海口","lon":110.2,"lat":20.05},
   {"version":"v2.0","hospital":"上海交通大学附属仁济医院","dept":"","pi":"","city":"上海","lon":121.47,"lat":31.23},
   {"version":"v2.0","hospital":"上海交通大学附属瑞金医院","dept":"","pi":"","city":"上海","lon":121.47,"lat":31.23},
-  {"version":"v2.0","hospital":"丽水市中心医院","dept":"","pi":"","city":"丽水","lon":119.92,"lat":28.45},
   {"version":"v2.0","hospital":"中国人民解放军总医院","dept":"","pi":"","city":"北京","lon":116.41,"lat":39.91},
   {"version":"v2.0","hospital":"北京大学第三医院","dept":"","pi":"","city":"北京","lon":116.41,"lat":39.91},
+  {"version":"v2.0","hospital":"CHUK-AIC","dept":"AIC","pi":"","city":"香港","lon":114.17,"lat":22.32},
   {"version":"v2.0","hospital":"东部战区总医院","dept":"","pi":"","city":"南京","lon":118.8,"lat":32.06},
   {"version":"v2.0","hospital":"南京市妇幼保健院","dept":"","pi":"","city":"南京","lon":118.8,"lat":32.06},
   {"version":"v2.0","hospital":"南通市通州区中医院","dept":"","pi":"","city":"南通","lon":120.89,"lat":31.98},
-  {"version":"v2.0","hospital":"浙江省台州医院","dept":"急诊科","pi":"","city":"台州","lon":121.43,"lat":28.66},
-  {"version":"v2.0","hospital":"浙江省台州医院","dept":"路桥院区","pi":"","city":"台州","lon":121.43,"lat":28.66},
-  {"version":"v2.0","hospital":"浙江省台州医院","dept":"重症医学科","pi":"","city":"台州","lon":121.43,"lat":28.66},
+  {"version":"v2.0","hospital":"吉林大学第一医院","dept":"","pi":"","city":"长春","lon":125.32,"lat":43.89},
   {"version":"v2.0","hospital":"哈尔滨医科大学附属第一医院","dept":"","pi":"","city":"哈尔滨","lon":126.54,"lat":45.8},
+  {"version":"v2.0","hospital":"太和县人民医院","dept":"","pi":"","city":"阜阳","lon":115.81,"lat":32.89},
   {"version":"v2.0","hospital":"宁波大学附属第一医院","dept":"重症医学科","pi":"Guodong Chen、He Wang、Shan Zhang、Jie Zhao、Yingying Xu、Jie Li、Weili Chen","city":"宁波","lon":121.62,"lat":29.86},
   {"version":"v2.0","hospital":"宁海县第一医院","dept":"重症医学科","pi":"","city":"宁波","lon":121.62,"lat":29.86},
-  {"version":"v2.0","hospital":"浙江医院","dept":"","pi":"","city":"杭州","lon":120.21,"lat":30.25},
-  {"version":"v2.0","hospital":"浙江大学医学院附属邵逸夫医院","dept":"重症医学科","pi":"","city":"杭州","lon":120.21,"lat":30.25},
-  {"version":"v2.0","hospital":"海南医科大学第一附属医院","dept":"","pi":"","city":"海口","lon":110.2,"lat":20.05},
-  {"version":"v2.0","hospital":"淮安市第一人民医院","dept":"","pi":"","city":"淮安","lon":119.02,"lat":33.61},
-  {"version":"v2.0","hospital":"温州医科大学附属第一医院","dept":"急诊科","pi":"","city":"温州","lon":120.67,"lat":28.0},
-  {"version":"v2.0","hospital":"温州医科大学附属第一医院","dept":"重症医学科","pi":"Jingye Pan、Yingru Lu、Songzan Qian","city":"温州","lon":120.67,"lat":28.0},
-  {"version":"v2.0","hospital":"湖州市中心医院","dept":"","pi":"","city":"湖州","lon":120.1,"lat":30.87},
-  {"version":"v2.0","hospital":"烟台毓璜顶医院","dept":"重症医学科","pi":"","city":"烟台","lon":121.45,"lat":37.46},
+  {"version":"v2.0","hospital":"富顺县人民医院","dept":"","pi":"","city":"自贡","lon":104.77,"lat":29.35},
   {"version":"v2.0","hospital":"河北医科大学第三医院","dept":"","pi":"","city":"石家庄","lon":114.51,"lat":38.04},
   {"version":"v2.0","hospital":"河北医科大学第四医院","dept":"","pi":"","city":"石家庄","lon":114.51,"lat":38.04},
+  {"version":"v2.0","hospital":"浙江医院","dept":"","pi":"","city":"杭州","lon":120.21,"lat":30.25},
+  {"version":"v2.0","hospital":"浙江大学医学院附属第四医院","dept":"","pi":"","city":"金华","lon":119.65,"lat":29.09},
+  {"version":"v2.0","hospital":"浙江省台州医院","dept":"重症医学科","pi":"","city":"台州","lon":121.43,"lat":28.66},
+  {"version":"v2.0","hospital":"浙江省台州医院","dept":"路桥院区","pi":"","city":"台州","lon":121.43,"lat":28.66},
+  {"version":"v2.0","hospital":"浙江省台州医院","dept":"急诊科","pi":"","city":"台州","lon":121.43,"lat":28.66},
+  {"version":"v2.0","hospital":"浙江大学医学院附属邵逸夫医院","dept":"","pi":"","city":"杭州","lon":120.21,"lat":30.25},
+  {"version":"v2.0","hospital":"浙江大学医学院附属邵逸夫医院","dept":"重症医学科","pi":"","city":"杭州","lon":120.21,"lat":30.25},
+  {"version":"v2.0","hospital":"浙江大学医学院附属邵逸夫医院","dept":"重症医学科（B区）","pi":"","city":"杭州","lon":120.21,"lat":30.25},
+  {"version":"v2.0","hospital":"浙江大学医学院附属邵逸夫医院","dept":"重症医学科（大运河院区）","pi":"","city":"杭州","lon":120.21,"lat":30.25},
+  {"version":"v2.0","hospital":"浙江大学医学院附属邵逸夫医院","dept":"重症医学科（钱塘院区）","pi":"","city":"杭州","lon":120.21,"lat":30.25},
+  {"version":"v2.0","hospital":"海南医科大学第一附属医院","dept":"","pi":"","city":"海口","lon":110.2,"lat":20.05},
+  {"version":"v2.0","hospital":"淮安市第一人民医院","dept":"","pi":"","city":"淮安","lon":119.02,"lat":33.61},
+  {"version":"v2.0","hospital":"温州医科大学附属第一医院","dept":"重症医学科","pi":"Jingye Pan、Yingru Lu、Songzan Qian","city":"温州","lon":120.67,"lat":28.0},
+  {"version":"v2.0","hospital":"温州医科大学附属第一医院","dept":"急诊科","pi":"","city":"温州","lon":120.67,"lat":28.0},
+  {"version":"v2.0","hospital":"湖州市中心医院","dept":"","pi":"","city":"湖州","lon":120.1,"lat":30.87},
+  {"version":"v2.0","hospital":"烟台毓璜顶医院","dept":"重症医学科（东区）","pi":"","city":"烟台","lon":121.45,"lat":37.46},
+  {"version":"v2.0","hospital":"烟台毓璜顶医院","dept":"重症医学科（莱山院区）","pi":"","city":"烟台","lon":121.45,"lat":37.46},
+  {"version":"v2.0","hospital":"烟台毓璜顶医院","dept":"重症医学科（西区）","pi":"","city":"烟台","lon":121.45,"lat":37.46},
   {"version":"v2.0","hospital":"福建医科大学附属协和医院","dept":"","pi":"","city":"福州","lon":119.3,"lat":26.08},
   {"version":"v2.0","hospital":"福建省立医院","dept":"心血管ICU","pi":"","city":"福州","lon":119.3,"lat":26.08},
   {"version":"v2.0","hospital":"福建省立医院","dept":"急诊科","pi":"","city":"福州","lon":119.3,"lat":26.08},
-  {"version":"v2.0","hospital":"富顺县人民医院","dept":"","pi":"","city":"自贡","lon":104.77,"lat":29.35},
   {"version":"v2.0","hospital":"自贡市第四人民医院","dept":"","pi":"","city":"自贡","lon":104.77,"lat":29.35},
-  {"version":"v2.0","hospital":"赣南医科大学第一附属医院","dept":"重症医学科","pi":"","city":"赣州","lon":114.93,"lat":25.83},
+  {"version":"v2.0","hospital":"赣南医科大学第一附属医院","dept":"综合 ICU","pi":"","city":"赣州","lon":114.93,"lat":25.83},
   {"version":"v2.0","hospital":"连云港第一人民医院","dept":"急诊科","pi":"","city":"连云港","lon":119.22,"lat":34.6},
-  {"version":"v2.0","hospital":"郑州大学第一附属医院","dept":"重症医学科","pi":"","city":"郑州","lon":113.65,"lat":34.75},
+  {"version":"v2.0","hospital":"郑州大学第一附属医院","dept":"综合 ICU","pi":"","city":"郑州","lon":113.65,"lat":34.75},
   {"version":"v2.0","hospital":"郑州大学第二附属医院","dept":"","pi":"","city":"郑州","lon":113.65,"lat":34.75},
   {"version":"v2.0","hospital":"重庆市急救医疗中心","dept":"","pi":"","city":"重庆","lon":106.55,"lat":29.56},
-  {"version":"v2.0","hospital":"东阳市人民医院","dept":"","pi":"","city":"金华","lon":119.65,"lat":29.09},
-  {"version":"v2.0","hospital":"浙江大学医学院附属第四医院","dept":"","pi":"","city":"金华","lon":119.65,"lat":29.09},
   {"version":"v2.0","hospital":"金华市中心医院","dept":"神经外科","pi":"","city":"金华","lon":119.65,"lat":29.09},
-  {"version":"v2.0","hospital":"吉林大学第一医院","dept":"","pi":"","city":"长春","lon":125.32,"lat":43.89},
-  {"version":"v2.0","hospital":"太和县人民医院","dept":"","pi":"","city":"阜阳","lon":115.81,"lat":32.89},
   {"version":"v2.0","hospital":"青岛大学附属医院","dept":"","pi":"","city":"青岛","lon":120.36,"lat":36.08},
-  {"version":"v2.0","hospital":"CHUK-AIC","dept":"","pi":"","city":"香港","lon":114.17,"lat":22.32}
+  {"version":"v2.0","hospital":"东阳市人民医院","dept":"","pi":"","city":"金华","lon":119.65,"lat":29.09},
+  {"version":"v2.0","hospital":"丽水市中心医院","dept":"","pi":"","city":"丽水","lon":119.92,"lat":28.45}
 ];
 
 
@@ -945,6 +954,13 @@ window.placesEN = {
   "CHUK-AIC": "CHUK-AIC",
   "心血管ICU": "Cardiovascular ICU",
   "路桥院区": "Luqiao Campus",
+  "重症医学科（B区）": "ICU (Zone B)",
+  "重症医学科（大运河院区）": "ICU (Grand Canal Campus)",
+  "重症医学科（钱塘院区）": "ICU (Qiantang Campus)",
+  "重症医学科（东区）": "ICU (East Campus)",
+  "重症医学科（莱山院区）": "ICU (Laishan Campus)",
+  "重症医学科（西区）": "ICU (West Campus)",
+  "综合 ICU": "General ICU",
 };
 
 </script>
@@ -1151,7 +1167,7 @@ function renderCenters(){
   $('#summary').textContent=(placeName(selected)||cityLabel)+' · '+hospitalLabel;
   $('#reset').hidden=!selected&&!q&&!version;
   const list=$('#centers');
-  list.innerHTML=Array.from(schools,([school,{city,depts}])=>'<div class="entry"><strong>'+(selected?'':'<button data-place="'+city+'">'+placeName(city)+'</button>')+placeName(school)+'</strong>'+Array.from(depts,([dept,pi])=>'<small>'+[dept?placeName(dept):'',...[...pi].filter(Boolean)].filter(Boolean).join(' · ')+'</small>').join('')+'</div>').join('')||'<p class="hint">'+localize('无匹配记录，请换一个关键词或查看全部。','No matches. Try another search or show all sites.')+'</p>';
+  list.innerHTML=Array.from(schools,([school,{city,depts}])=>'<div class="entry"><strong>'+(selected?'':'<button data-place="'+city+'">'+placeName(city)+'</button>')+placeName(school)+'</strong>'+Array.from(depts,([dept,pi])=>(()=>{const tag=dept?'<span class="unit-tag">'+placeName(dept)+'</span>':'';const who=[...pi].filter(Boolean).join(localize('、',', '));return (tag||who)?'<small>'+tag+(who?'<span class="pi-name">'+who+'</span>':'')+'</small>':''})()).join('')+'</div>').join('')||'<p class="hint">'+localize('无匹配记录，请换一个关键词或查看全部。','No matches. Try another search or show all sites.')+'</p>';
   list.scrollTop=0;
   $$('#versions button').forEach((btn,i)=>btn.setAttribute('aria-pressed',i===version));
   for(const id of Object.keys(regions)){
